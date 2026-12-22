@@ -1,0 +1,1309 @@
+{
+  "cases": [
+    {
+      "case": "bounds_and_type_constants",
+      "expected": [
+        49,
+        50,
+        73,
+        256,
+        256,
+        256,
+        1000
+      ],
+      "got": [
+        49,
+        50,
+        73,
+        256,
+        256,
+        256,
+        1000
+      ],
+      "pass": true
+    },
+    {
+      "case": "flag_values",
+      "expected": [
+        3221225472,
+        1073741823,
+        0,
+        1073741823
+      ],
+      "got": [
+        3221225472,
+        1073741823,
+        0,
+        1073741823
+      ],
+      "pass": true
+    },
+    {
+      "case": "amendment_gate_and_preflight_order",
+      "expected": [
+        "temDISABLED",
+        "temDISABLED",
+        "temINVALID_FLAG",
+        "temEMPTY_DID",
+        "temMALFORMED",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "got": [
+        "temDISABLED",
+        "temDISABLED",
+        "temINVALID_FLAG",
+        "temEMPTY_DID",
+        "temMALFORMED",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "case": "preflight_presence_matrix",
+      "expected": [
+        "temEMPTY_DID",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "got": [
+        "temEMPTY_DID",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "case": "preflight_all_present_empty",
+      "expected": [
+        "temEMPTY_DID",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "got": [
+        "temEMPTY_DID",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "case": "preflight_single_or_pair_empty_passes",
+      "expected": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "got": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "case": "preflight_length_boundaries_uri",
+      "expected": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temMALFORMED",
+        "temMALFORMED"
+      ],
+      "got": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temMALFORMED",
+        "temMALFORMED"
+      ],
+      "pass": true
+    },
+    {
+      "case": "preflight_length_boundaries_document",
+      "expected": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temMALFORMED",
+        "temMALFORMED"
+      ],
+      "got": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temMALFORMED",
+        "temMALFORMED"
+      ],
+      "pass": true
+    },
+    {
+      "case": "preflight_length_boundaries_data",
+      "expected": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temMALFORMED",
+        "temMALFORMED"
+      ],
+      "got": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temMALFORMED",
+        "temMALFORMED"
+      ],
+      "pass": true
+    },
+    {
+      "case": "preflight_length_order_and_combos",
+      "expected": [
+        "temMALFORMED",
+        "temMALFORMED",
+        "tesSUCCESS",
+        "temEMPTY_DID"
+      ],
+      "got": [
+        "temMALFORMED",
+        "temMALFORMED",
+        "tesSUCCESS",
+        "temEMPTY_DID"
+      ],
+      "pass": true
+    },
+    {
+      "case": "create_single_field_each",
+      "expected": [
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "DIDDocument"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "Data"
+          ],
+          false
+        ]
+      ],
+      "got": [
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "DIDDocument"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "Data"
+          ],
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "create_all_fields_and_empty_skipped",
+      "expected": [
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "DIDDocument",
+            "Data",
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "Data"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "URI"
+          ],
+          false
+        ]
+      ],
+      "got": [
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "DIDDocument",
+            "Data",
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "Data"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "URI"
+          ],
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "create_only_empty_fix_enabled",
+      "expected": [
+        [
+          "tecEMPTY_DID",
+          0,
+          [],
+          false
+        ],
+        [
+          "tecEMPTY_DID",
+          0,
+          [],
+          false
+        ],
+        [
+          "tecEMPTY_DID",
+          0,
+          [],
+          false
+        ]
+      ],
+      "got": [
+        [
+          "tecEMPTY_DID",
+          0,
+          [],
+          false
+        ],
+        [
+          "tecEMPTY_DID",
+          0,
+          [],
+          false
+        ],
+        [
+          "tecEMPTY_DID",
+          0,
+          [],
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "create_only_empty_fix_disabled",
+      "expected": [
+        [
+          "tesSUCCESS",
+          1,
+          [],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [],
+          false
+        ]
+      ],
+      "got": [
+        [
+          "tesSUCCESS",
+          1,
+          [],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [],
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "create_reserve_exact_boundary",
+      "expected": [
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tecINSUFFICIENT_RESERVE",
+          0,
+          [],
+          false
+        ]
+      ],
+      "got": [
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tecINSUFFICIENT_RESERVE",
+          0,
+          [],
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "create_reserve_owner_count_scaling",
+      "expected": [
+        10000000,
+        12000000,
+        16000000,
+        [
+          "tecINSUFFICIENT_RESERVE",
+          2,
+          [],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          3,
+          [
+            "URI"
+          ],
+          false
+        ]
+      ],
+      "got": [
+        10000000,
+        12000000,
+        16000000,
+        [
+          "tecINSUFFICIENT_RESERVE",
+          2,
+          [],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          3,
+          [
+            "URI"
+          ],
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "create_missing_account_and_dir_full",
+      "expected": [
+        [
+          "tefINTERNAL",
+          0,
+          [],
+          false
+        ],
+        [
+          "tecDIR_FULL",
+          0,
+          [],
+          true
+        ],
+        [
+          "tefINTERNAL",
+          0,
+          [],
+          false
+        ]
+      ],
+      "got": [
+        [
+          "tefINTERNAL",
+          0,
+          [],
+          false
+        ],
+        [
+          "tecDIR_FULL",
+          0,
+          [],
+          true
+        ],
+        [
+          "tefINTERNAL",
+          0,
+          [],
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "create_fix_empty_before_reserve",
+      "expected": [
+        [
+          "tecEMPTY_DID",
+          0,
+          [],
+          false
+        ],
+        [
+          "tecINSUFFICIENT_RESERVE",
+          0,
+          [],
+          false
+        ],
+        [
+          "tecEMPTY_DID",
+          0,
+          [],
+          false
+        ]
+      ],
+      "got": [
+        [
+          "tecEMPTY_DID",
+          0,
+          [],
+          false
+        ],
+        [
+          "tecINSUFFICIENT_RESERVE",
+          0,
+          [],
+          false
+        ],
+        [
+          "tecEMPTY_DID",
+          0,
+          [],
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "update_partial_and_replace",
+      "expected": [
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "Data",
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          3,
+          [
+            "DIDDocument",
+            "URI"
+          ],
+          false
+        ]
+      ],
+      "got": [
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "Data",
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          3,
+          [
+            "DIDDocument",
+            "URI"
+          ],
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "update_clear_one_of_many",
+      "expected": [
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "Data"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "DIDDocument",
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "Data"
+          ],
+          false
+        ]
+      ],
+      "got": [
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "Data"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "DIDDocument",
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "Data"
+          ],
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "update_clear_last_field_tec_empty",
+      "expected": [
+        [
+          "tecEMPTY_DID",
+          1,
+          [
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tecEMPTY_DID",
+          1,
+          [
+            "Data",
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tecEMPTY_DID",
+          1,
+          [
+            "DIDDocument",
+            "Data",
+            "URI"
+          ],
+          false
+        ]
+      ],
+      "got": [
+        [
+          "tecEMPTY_DID",
+          1,
+          [
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tecEMPTY_DID",
+          1,
+          [
+            "Data",
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tecEMPTY_DID",
+          1,
+          [
+            "DIDDocument",
+            "Data",
+            "URI"
+          ],
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "update_absent_unchanged_and_no_reserve",
+      "expected": [
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "Data",
+            "URI"
+          ],
+          false
+        ]
+      ],
+      "got": [
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "Data",
+            "URI"
+          ],
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "delete_existing_and_nonexistent",
+      "expected": [
+        [
+          "tesSUCCESS",
+          0,
+          true,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          2,
+          true,
+          false
+        ],
+        [
+          "tecNO_ENTRY",
+          1,
+          false,
+          false
+        ]
+      ],
+      "got": [
+        [
+          "tesSUCCESS",
+          0,
+          true,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          2,
+          true,
+          false
+        ],
+        [
+          "tecNO_ENTRY",
+          1,
+          false,
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "delete_failure_paths",
+      "expected": [
+        [
+          "tefBAD_LEDGER",
+          1,
+          false,
+          false
+        ],
+        [
+          "tecINTERNAL",
+          1,
+          false,
+          true
+        ],
+        [
+          "tecNO_ENTRY",
+          1,
+          false,
+          false
+        ]
+      ],
+      "got": [
+        [
+          "tefBAD_LEDGER",
+          1,
+          false,
+          false
+        ],
+        [
+          "tecINTERNAL",
+          1,
+          false,
+          true
+        ],
+        [
+          "tecNO_ENTRY",
+          1,
+          false,
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "delete_preflight_always_success",
+      "expected": [
+        "tesSUCCESS",
+        "temDISABLED",
+        "temINVALID_FLAG"
+      ],
+      "got": [
+        "tesSUCCESS",
+        "temDISABLED",
+        "temINVALID_FLAG"
+      ],
+      "pass": true
+    },
+    {
+      "case": "lifecycle_create_update_delete",
+      "expected": [
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "Data",
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "Data"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          0,
+          true,
+          false
+        ],
+        [
+          "tecNO_ENTRY",
+          0,
+          false,
+          false
+        ]
+      ],
+      "got": [
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "Data",
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "Data"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          0,
+          true,
+          false
+        ],
+        [
+          "tecNO_ENTRY",
+          0,
+          false,
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "lifecycle_delete_then_recreate",
+      "expected": [
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          0,
+          true,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "Data"
+          ],
+          false
+        ],
+        [
+          "tecINSUFFICIENT_RESERVE",
+          0,
+          [],
+          false
+        ]
+      ],
+      "got": [
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          0,
+          true,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "Data"
+          ],
+          false
+        ],
+        [
+          "tecINSUFFICIENT_RESERVE",
+          0,
+          [],
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "account_delete_did_deletable",
+      "expected": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tecHAS_OBLIGATIONS",
+        "tecHAS_OBLIGATIONS"
+      ],
+      "got": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tecHAS_OBLIGATIONS",
+        "tecHAS_OBLIGATIONS"
+      ],
+      "pass": true
+    },
+    {
+      "case": "account_delete_count_boundary",
+      "expected": [
+        "tesSUCCESS",
+        "tefTOO_BIG",
+        "tecHAS_OBLIGATIONS",
+        "tefTOO_BIG"
+      ],
+      "got": [
+        "tesSUCCESS",
+        "tefTOO_BIG",
+        "tecHAS_OBLIGATIONS",
+        "tefTOO_BIG"
+      ],
+      "pass": true
+    },
+    {
+      "case": "entry_shape_documented",
+      "expected": [
+        [
+          "sfAccount",
+          "sfOwnerNode",
+          "sfPreviousTxnID",
+          "sfPreviousTxnLgrSeq"
+        ],
+        [
+          "sfDIDDocument",
+          "sfURI",
+          "sfData"
+        ],
+        []
+      ],
+      "got": [
+        [
+          "sfAccount",
+          "sfOwnerNode",
+          "sfPreviousTxnID",
+          "sfPreviousTxnLgrSeq"
+        ],
+        [
+          "sfDIDDocument",
+          "sfURI",
+          "sfData"
+        ],
+        []
+      ],
+      "pass": true
+    },
+    {
+      "case": "keylet_inputs_documented",
+      "expected": [
+        73,
+        73,
+        [
+          "account"
+        ]
+      ],
+      "got": [
+        73,
+        73,
+        [
+          "account"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "field_type_codes_documented",
+      "expected": [
+        [
+          "sfURI",
+          "VL",
+          5
+        ],
+        [
+          "sfDIDDocument",
+          "VL",
+          26
+        ],
+        [
+          "sfData",
+          "VL",
+          27
+        ]
+      ],
+      "got": [
+        [
+          "sfURI",
+          "VL",
+          5
+        ],
+        [
+          "sfDIDDocument",
+          "VL",
+          26
+        ],
+        [
+          "sfData",
+          "VL",
+          27
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "rpc_parse_did_documented",
+      "expected": [
+        [
+          "keylet_did",
+          "account"
+        ],
+        "malformedAddress"
+      ],
+      "got": [
+        [
+          "keylet_did",
+          "account"
+        ],
+        "malformedAddress"
+      ],
+      "pass": true
+    },
+    {
+      "case": "create_max_length_fields",
+      "expected": [
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "DIDDocument",
+            "Data",
+            "URI"
+          ],
+          false
+        ],
+        "temMALFORMED"
+      ],
+      "got": [
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "DIDDocument",
+            "Data",
+            "URI"
+          ],
+          false
+        ],
+        "temMALFORMED"
+      ],
+      "pass": true
+    },
+    {
+      "case": "update_clear_absent_field",
+      "expected": [
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tecEMPTY_DID",
+          1,
+          [
+            "URI"
+          ],
+          false
+        ]
+      ],
+      "got": [
+        [
+          "tesSUCCESS",
+          1,
+          [
+            "URI"
+          ],
+          false
+        ],
+        [
+          "tecEMPTY_DID",
+          1,
+          [
+            "URI"
+          ],
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "lifecycle_empty_create_fix_toggle",
+      "expected": [
+        "tesSUCCESS",
+        [
+          "tesSUCCESS",
+          1,
+          [],
+          false
+        ],
+        [
+          "tecEMPTY_DID",
+          0,
+          [],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          0,
+          true,
+          false
+        ]
+      ],
+      "got": [
+        "tesSUCCESS",
+        [
+          "tesSUCCESS",
+          1,
+          [],
+          false
+        ],
+        [
+          "tecEMPTY_DID",
+          0,
+          [],
+          false
+        ],
+        [
+          "tesSUCCESS",
+          0,
+          true,
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "exact_result_codes",
+      "expected": [
+        -299,
+        -276,
+        -273,
+        -254,
+        -195,
+        -192,
+        0,
+        121,
+        140,
+        141,
+        144,
+        187
+      ],
+      "got": [
+        -299,
+        -276,
+        -273,
+        -254,
+        -195,
+        -192,
+        0,
+        121,
+        140,
+        141,
+        144,
+        187
+      ],
+      "pass": true
+    },
+    {
+      "case": "constants_canonical_sha256_full",
+      "expected": "57b696cab26de6e2fd48659a32656b2b3ee0b050ba49b7a67e711f5e8f49c60a",
+      "got": "57b696cab26de6e2fd48659a32656b2b3ee0b050ba49b7a67e711f5e8f49c60a",
+      "pass": true
+    }
+  ],
+  "constants_canonical_sha256": "57b696cab26de6e2fd48659a32656b2b3ee0b050ba49b7a67e711f5e8f49c60a",
+  "overall_pass": true,
+  "pinned_commit": "0085a1ff885d6a446369cf73a4430f75af22be55"
+}
